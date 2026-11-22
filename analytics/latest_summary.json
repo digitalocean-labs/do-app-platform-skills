@@ -1,121 +1,109 @@
 {
-  "generated_at": "2026-11-15T04:21:05.275707+00:00",
+  "generated_at": "2026-11-22T04:21:20.078196+00:00",
   "summary": {
-    "total_views": 79,
-    "unique_visitors": 57,
-    "total_clones": 1690,
-    "unique_cloners": 537,
+    "total_views": 73,
+    "unique_visitors": 40,
+    "total_clones": 844,
+    "unique_cloners": 543,
     "popular_paths_count": 10,
-    "referrers_count": 6
+    "referrers_count": 4
   },
   "top_content": [
     {
       "path": "/digitalocean-labs/do-app-platform-skills",
       "title": "Overview",
-      "count": 40,
-      "uniques": 29,
-      "date": "2026-11-15"
+      "count": 35,
+      "uniques": 28,
+      "date": "2026-11-22"
     },
     {
-      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/Docs",
-      "title": "/tree/main/Docs",
-      "count": 3,
-      "uniques": 3,
-      "date": "2026-11-15"
+      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/deployment",
+      "title": "/tree/main/skills/deployment",
+      "count": 4,
+      "uniques": 2,
+      "date": "2026-11-22"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills",
       "title": "/tree/main/skills",
       "count": 3,
       "uniques": 3,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/blob/main/CODE_OF_CONDUCT.md",
       "title": "/blob/main/CODE_OF_CONDUCT.md",
       "count": 3,
       "uniques": 2,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/planner",
+      "title": "/tree/main/skills/planner",
+      "count": 3,
+      "uniques": 2,
+      "date": "2026-11-22"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/blob/main/LICENSE",
       "title": "/blob/main/LICENSE",
       "count": 2,
       "uniques": 2,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     },
     {
-      "path": "/digitalocean-labs/do-app-platform-skills/commit/1e34935c0c68b87d259fe42a64cc063467d4e461",
-      "title": "/commit/1e34935c0c68b87d259fe42a64cc063467d4e461",
+      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/architecture/Docs/developer-guide.md",
+      "title": "/blob/main/architecture/Docs/developer-guide.md",
       "count": 2,
       "uniques": 2,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     },
     {
-      "path": "/digitalocean-labs/do-app-platform-skills/commit/2e5ad601b8b768dc86fb011cc0a2147e69670394",
-      "title": "/commit/2e5ad601b8b768dc86fb011cc0a2147e69670394",
+      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/devcontainers",
+      "title": "/tree/main/skills/devcontainers",
       "count": 2,
       "uniques": 2,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     },
     {
-      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/tests",
-      "title": "/tree/main/tests",
+      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/migration",
+      "title": "/tree/main/skills/migration",
       "count": 2,
       "uniques": 2,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/blob/main/SKILL.md",
       "title": "/blob/main/SKILL.md",
       "count": 2,
       "uniques": 1,
-      "date": "2026-11-15"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/planner",
-      "title": "/tree/main/skills/planner",
-      "count": 2,
-      "uniques": 1,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     }
   ],
   "top_referrers": [
     {
-      "referrer": "aocr.org",
-      "count": 14,
-      "uniques": 14,
-      "date": "2026-11-15"
-    },
-    {
-      "referrer": "Google",
-      "count": 11,
-      "uniques": 11,
-      "date": "2026-11-15"
-    },
-    {
       "referrer": "github.com",
       "count": 11,
       "uniques": 7,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
+    },
+    {
+      "referrer": "Google",
+      "count": 8,
+      "uniques": 7,
+      "date": "2026-11-22"
     },
     {
       "referrer": "kagi.com",
       "count": 2,
       "uniques": 2,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     },
     {
       "referrer": "waves.digitalocean.com",
       "count": 2,
       "uniques": 1,
-      "date": "2026-11-15"
-    },
-    {
-      "referrer": "github-com.btglss.net",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-11-15"
+      "date": "2026-11-22"
     }
   ]
 }
