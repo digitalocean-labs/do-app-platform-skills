@@ -1,109 +1,103 @@
 {
-  "generated_at": "2026-11-29T04:22:38.821535+00:00",
+  "generated_at": "2026-12-06T04:21:21.416074+00:00",
   "summary": {
-    "total_views": 70,
-    "unique_visitors": 43,
-    "total_clones": 854,
-    "unique_cloners": 556,
+    "total_views": 47,
+    "unique_visitors": 37,
+    "total_clones": 877,
+    "unique_cloners": 575,
     "popular_paths_count": 10,
-    "referrers_count": 4
+    "referrers_count": 3
   },
   "top_content": [
     {
       "path": "/digitalocean-labs/do-app-platform-skills",
       "title": "Overview",
-      "count": 38,
-      "uniques": 31,
-      "date": "2026-11-29"
+      "count": 32,
+      "uniques": 26,
+      "date": "2026-12-06"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills",
       "title": "/tree/main/skills",
-      "count": 4,
-      "uniques": 4,
-      "date": "2026-11-29"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/deployment",
-      "title": "/tree/main/skills/deployment",
-      "count": 4,
-      "uniques": 2,
-      "date": "2026-11-29"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/devcontainers",
-      "title": "/tree/main/skills/devcontainers",
-      "count": 2,
-      "uniques": 2,
-      "date": "2026-11-29"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/planner",
-      "title": "/tree/main/skills/planner",
-      "count": 2,
-      "uniques": 2,
-      "date": "2026-11-29"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-11-29"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/architecture/Docs/developer-guide.md",
-      "title": "/blob/main/architecture/Docs/developer-guide.md",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-11-29"
+      "count": 3,
+      "uniques": 3,
+      "date": "2026-12-06"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/ai-services/reference/serverless-inference.md",
       "title": "/blob/main/skills/ai-services/reference/serverless-inference.md",
       "count": 1,
       "uniques": 1,
-      "date": "2026-11-29"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/deployment/SKILL.md",
-      "title": "/blob/main/skills/deployment/SKILL.md",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-11-29"
+      "date": "2026-12-06"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/devcontainers/reference/s3-storage-patterns.md",
       "title": "/blob/main/skills/devcontainers/reference/s3-storage-patterns.md",
       "count": 1,
       "uniques": 1,
-      "date": "2026-11-29"
+      "date": "2026-12-06"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/migration/SKILL.md",
+      "title": "/blob/main/skills/migration/SKILL.md",
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-06"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/troubleshooting/reference/diagnostic-scripts.md",
+      "title": "/blob/main/skills/troubleshooting/reference/diagnostic-scripts.md",
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-06"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/troubleshooting/reference/live-troubleshooting.md",
+      "title": "/blob/main/skills/troubleshooting/reference/live-troubleshooting.md",
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-06"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/issues",
+      "title": "/issues",
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-06"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/issues/14",
+      "title": "/issues/14",
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-06"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/pull/11",
+      "title": "/pull/11",
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-06"
     }
   ],
   "top_referrers": [
     {
       "referrer": "Google",
-      "count": 18,
-      "uniques": 15,
-      "date": "2026-11-29"
+      "count": 17,
+      "uniques": 14,
+      "date": "2026-12-06"
     },
     {
       "referrer": "github.com",
-      "count": 9,
-      "uniques": 7,
-      "date": "2026-11-29"
+      "count": 6,
+      "uniques": 5,
+      "date": "2026-12-06"
     },
     {
       "referrer": "digitalocean.com",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-11-29"
-    },
-    {
-      "referrer": "waves.digitalocean.com",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-11-29"
+      "count": 2,
+      "uniques": 2,
+      "date": "2026-12-06"
     }
   ]
 }
