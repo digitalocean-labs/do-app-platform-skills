@@ -1,103 +1,75 @@
 {
-  "generated_at": "2026-12-06T04:21:21.416074+00:00",
+  "generated_at": "2026-12-13T04:25:37.881546+00:00",
   "summary": {
-    "total_views": 47,
-    "unique_visitors": 37,
-    "total_clones": 877,
-    "unique_cloners": 575,
-    "popular_paths_count": 10,
+    "total_views": 27,
+    "unique_visitors": 23,
+    "total_clones": 934,
+    "unique_cloners": 562,
+    "popular_paths_count": 6,
     "referrers_count": 3
   },
   "top_content": [
     {
       "path": "/digitalocean-labs/do-app-platform-skills",
       "title": "Overview",
-      "count": 32,
-      "uniques": 26,
-      "date": "2026-12-06"
+      "count": 22,
+      "uniques": 19,
+      "date": "2026-12-13"
     },
     {
-      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills",
-      "title": "/tree/main/skills",
-      "count": 3,
-      "uniques": 3,
-      "date": "2026-12-06"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/ai-services/reference/serverless-inference.md",
-      "title": "/blob/main/skills/ai-services/reference/serverless-inference.md",
+      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/SKILL.md",
+      "title": "/blob/main/SKILL.md",
       "count": 1,
       "uniques": 1,
-      "date": "2026-12-06"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/devcontainers/reference/s3-storage-patterns.md",
-      "title": "/blob/main/skills/devcontainers/reference/s3-storage-patterns.md",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-12-06"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/migration/SKILL.md",
-      "title": "/blob/main/skills/migration/SKILL.md",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-12-06"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/troubleshooting/reference/diagnostic-scripts.md",
-      "title": "/blob/main/skills/troubleshooting/reference/diagnostic-scripts.md",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-12-06"
+      "date": "2026-12-13"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/blob/main/skills/troubleshooting/reference/live-troubleshooting.md",
       "title": "/blob/main/skills/troubleshooting/reference/live-troubleshooting.md",
       "count": 1,
       "uniques": 1,
-      "date": "2026-12-06"
-    },
-    {
-      "path": "/digitalocean-labs/do-app-platform-skills/issues",
-      "title": "/issues",
-      "count": 1,
-      "uniques": 1,
-      "date": "2026-12-06"
+      "date": "2026-12-13"
     },
     {
       "path": "/digitalocean-labs/do-app-platform-skills/issues/14",
       "title": "/issues/14",
       "count": 1,
       "uniques": 1,
-      "date": "2026-12-06"
+      "date": "2026-12-13"
     },
     {
-      "path": "/digitalocean-labs/do-app-platform-skills/pull/11",
-      "title": "/pull/11",
+      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills",
+      "title": "/tree/main/skills",
       "count": 1,
       "uniques": 1,
-      "date": "2026-12-06"
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/digitalocean-labs/do-app-platform-skills/tree/main/skills/migration",
+      "title": "/tree/main/skills/migration",
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-13"
     }
   ],
   "top_referrers": [
     {
       "referrer": "Google",
-      "count": 17,
-      "uniques": 14,
-      "date": "2026-12-06"
+      "count": 12,
+      "uniques": 11,
+      "date": "2026-12-13"
     },
     {
       "referrer": "github.com",
-      "count": 6,
-      "uniques": 5,
-      "date": "2026-12-06"
+      "count": 3,
+      "uniques": 2,
+      "date": "2026-12-13"
     },
     {
       "referrer": "digitalocean.com",
-      "count": 2,
-      "uniques": 2,
-      "date": "2026-12-06"
+      "count": 1,
+      "uniques": 1,
+      "date": "2026-12-13"
     }
   ]
 }
